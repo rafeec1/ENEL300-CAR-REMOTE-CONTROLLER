@@ -1,5 +1,5 @@
-#ifndef ULTRASONIC_MAYBE_H
-#define ULTRASONIC_MAYBE_H
+#ifndef ULTRASONIC_SENSOR_H
+#define ULTRASONIC_SENSOR_H
 
 void distanceBegin();
 void distanceUpdate();
